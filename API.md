@@ -4,7 +4,7 @@
 >
 > ```json
 > {
->   "code":"SUCCESS",//ERROR, FAILED,
+>   "code":"SUCCESS",#ERROR, FAILED,
 >   "message":"SUCCESS", //ERROR, FAILED,
 >   "data":{}// {}, [], null
 > }
