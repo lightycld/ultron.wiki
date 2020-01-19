@@ -105,7 +105,7 @@
 
 - Request Paramters:
 
-  | name     | type   | requried | limit |
+  | name     | type   | requried | length |
   | -------- | ------ | -------- | ----- |
   | username | String | true     | 2-10  |
   | phone    | String | true     | 11    |
